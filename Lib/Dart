@@ -1,0 +1,24 @@
+import 'package:flutter/material.dart';
+import 'screens/home_screen.dart';
+
+void main() {
+  runApp(const VoiceSwapApp());
+}
+
+class VoiceSwapApp extends StatelessWidget {
+  const VoiceSwapApp({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    return MaterialApp(
+      title: 'مبدل الصوت',
+      debugShowCheckedModeBanner: false,
+      theme: ThemeData(
+        primarySwatch: Colors.deepPurple,
+        useMaterial3: true,
+      ),
+      locale: const Locale('ar'),
+      home: const HomeScreen(),
+    );
+  }
+}
